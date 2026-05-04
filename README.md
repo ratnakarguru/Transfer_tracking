@@ -61,6 +61,7 @@ payflow/
 cd backend
 pip install -r requirements.txt
 uvicorn main:app --reload
+py -m uvicorn main:app --reload
 ```
 
 Backend runs at: http://localhost:8000  
